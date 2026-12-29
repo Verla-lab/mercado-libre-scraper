@@ -1,0 +1,62 @@
+[
+  {
+    "item_id": "MLM1",
+    "title": "Filter A",
+    "pack": 4,
+    "currency": "MXN",
+    "price": "800.00",
+    "reference": "1000.00",
+    "discount_pct": "20.00",
+    "unit_price": "200.00",
+    "change_pct": "-5.88",
+    "status": "comparable"
+  },
+  {
+    "item_id": "MLM2",
+    "title": "Filter B",
+    "pack": 4,
+    "currency": "MXN",
+    "price": "720.00",
+    "reference": "900.00",
+    "discount_pct": "20.00",
+    "unit_price": "180.00",
+    "change_pct": "0.00",
+    "status": "comparable"
+  },
+  {
+    "item_id": "MLM3",
+    "title": "Filter C",
+    "pack": 2,
+    "currency": "MXN",
+    "price": "500.00",
+    "reference": "625.00",
+    "discount_pct": "20.00",
+    "unit_price": "250.00",
+    "change_pct": null,
+    "status": "pack_changed"
+  },
+  {
+    "item_id": "MLM4",
+    "title": "Filter D",
+    "pack": 4,
+    "currency": "MXN",
+    "price": "760.00",
+    "reference": null,
+    "discount_pct": null,
+    "unit_price": "190.00",
+    "change_pct": null,
+    "status": "first_seen"
+  },
+  {
+    "item_id": "MLM5",
+    "title": "Filter E",
+    "pack": 4,
+    "currency": "MXN",
+    "price": "790.00",
+    "reference": null,
+    "discount_pct": null,
+    "unit_price": "197.50",
+    "change_pct": "-5.95",
+    "status": "comparable"
+  }
+]

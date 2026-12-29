@@ -1,0 +1,30 @@
+[
+  {
+    "item_id": "MLM1",
+    "pack": 4,
+    "title": "Filter A",
+    "currency": "MXN",
+    "price": "850.00"
+  },
+  {
+    "item_id": "MLM2",
+    "pack": 4,
+    "title": "Filter B",
+    "currency": "MXN",
+    "price": "720.00"
+  },
+  {
+    "item_id": "MLM3",
+    "pack": 4,
+    "title": "Filter C",
+    "currency": "MXN",
+    "price": "800.00"
+  },
+  {
+    "item_id": "MLM5",
+    "pack": 4,
+    "title": "Filter E",
+    "currency": "MXN",
+    "price": "840.00"
+  }
+]

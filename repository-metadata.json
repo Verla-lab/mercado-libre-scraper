@@ -1,0 +1,18 @@
+{
+  "slug": "mercado-libre-scraper",
+  "proposed_owner": "Verla-lab",
+  "default_branch": "main",
+  "title": "Mercado Libre Scraper — Products, Prices and Discounts in Python",
+  "description": "Export authorized Mercado Libre Mexico product prices, promotional discounts and changes between two snapshots with Python.",
+  "topics": [
+    "mercado-libre",
+    "price-tracking",
+    "ecommerce",
+    "python",
+    "csv",
+    "json",
+    "open-data-tools"
+  ],
+  "status": "experimental",
+  "engineering_review": "pending"
+}

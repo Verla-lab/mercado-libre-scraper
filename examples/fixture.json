@@ -1,0 +1,61 @@
+{
+  "items": [
+    "MLM1:4",
+    "MLM2:4",
+    "MLM3:2",
+    "MLM4:4",
+    "MLM5:4"
+  ],
+  "responses": {
+    "/items/MLM1": {
+      "id": "MLM1",
+      "title": "Filter A",
+      "site_id": "MLM"
+    },
+    "/items/MLM1/sale_price?context=channel_marketplace": {
+      "amount": 800,
+      "regular_amount": 1000,
+      "currency_id": "MXN"
+    },
+    "/items/MLM2": {
+      "id": "MLM2",
+      "title": "Filter B",
+      "site_id": "MLM"
+    },
+    "/items/MLM2/sale_price?context=channel_marketplace": {
+      "amount": 720,
+      "regular_amount": 900,
+      "currency_id": "MXN"
+    },
+    "/items/MLM3": {
+      "id": "MLM3",
+      "title": "Filter C",
+      "site_id": "MLM"
+    },
+    "/items/MLM3/sale_price?context=channel_marketplace": {
+      "amount": 500,
+      "regular_amount": 625,
+      "currency_id": "MXN"
+    },
+    "/items/MLM4": {
+      "id": "MLM4",
+      "title": "Filter D",
+      "site_id": "MLM"
+    },
+    "/items/MLM4/sale_price?context=channel_marketplace": {
+      "amount": 760,
+      "regular_amount": null,
+      "currency_id": "MXN"
+    },
+    "/items/MLM5": {
+      "id": "MLM5",
+      "title": "Filter E",
+      "site_id": "MLM"
+    },
+    "/items/MLM5/sale_price?context=channel_marketplace": {
+      "amount": 790,
+      "regular_amount": null,
+      "currency_id": "MXN"
+    }
+  }
+}
